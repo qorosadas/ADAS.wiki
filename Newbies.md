@@ -1,1 +1,1 @@
-Newbies
+Regarding the detailed rules and notices that each developer should know, refer to [How to use issue tracking tool](https://github.com/qorosadas/ADAS/wiki/How-to-use-issue-tracking-tool).
