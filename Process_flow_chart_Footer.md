@@ -1,1 +1,0 @@
-![for the process of create project issue process, please refer to the followed link ](Qoros_share\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\Generic\11_process)
