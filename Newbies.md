@@ -11,4 +11,6 @@ for the process of create project issue process, please refer to the followed li
 
 2. Product development sharefold incuding other function's materials and documents
     Q:\PRD_DEV
+3. The latest ADAS features spec with updating onging and template
+   Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\C26\SPEC
    
