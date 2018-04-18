@@ -1,17 +1,17 @@
 Regarding the detailed rules and notices that each developer should know, refer to [How to use issue tracking tool](https://github.com/qorosadas/ADAS/wiki/How-to-use-issue-tracking-tool).
 
 
-# issue process flow chart
+### issue process flow chart
 for the process of create project issue process, please refer to the followed link
 (Qoros_share\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\Generic\11_process)
 
-# sharefolders of Projects and ADAS team 
+### share folders of Projects and ADAS team 
 1. ADAS team engineering sharefolder including projects, team meetings and training materials
    Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS
 
 2. Product development sharefolder including other function's materials and documents
     Q:\PRD_DEV
-3. The latest ADAS features spec with updating onging and template
+3. The latest ADAS features spec with updating ongoing and template
    Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\C26\SPEC
 
    
