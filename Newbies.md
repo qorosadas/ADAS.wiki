@@ -14,4 +14,5 @@ for the process of create project issue process, please refer to the followed li
 3. The latest ADAS features spec with updating ongoing and template
    Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\C26\SPEC
 
-   
+### share folder of issues
+Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\Generic\12_work products\Issues pool  
