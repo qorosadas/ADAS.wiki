@@ -4,3 +4,11 @@ Regarding the detailed rules and notices that each developer should know, refer 
 # issue process flow chart
 for the process of create project issue process, please refer to the followed link
 (Qoros_share\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\Generic\11_process)
+
+
+1. ADAS team engineering sharefold including projects, team meetings and training materials
+   Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS
+
+2. Product development sharefold incuding other function's materials and documents
+    Q:\PRD_DEV
+   
