@@ -16,3 +16,16 @@ for the process of create project issue process, please refer to the followed li
 
 ### Share folder of issues
 Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\Generic\12_work products\Issues pool  
+
+### Template of tickets
+1. Description of tickets
+Description:
+Describe the ticket in this part so that everyone can understand it
+
+Expectation:
+Give the expectation of this ticket so that everyone knows this ticket is finished or not
+
+2. Comments of tickets
+xxxx/xx/xx: content
+
+
