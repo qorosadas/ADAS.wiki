@@ -36,6 +36,8 @@ Q:\PRD_DEV\Vehicle Engineering-AD\Vehicle Engineering-ADAS\Generic\12_work produ
 
    Give the expectation of this ticket so that everyone knows this ticket is finished or not
 
+-- out of date
+
 2. Comments of tickets
 
    xxxx/xx/xx(write down the date when you give comments): 
